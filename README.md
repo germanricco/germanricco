@@ -58,3 +58,9 @@ Modelado dinámico y diseño de una arquitectura de control en cascada (FOC + PI
 ![Python](https://img.shields.io/badge/Python-1f6feb?style=flat-square) ![KMeans](https://img.shields.io/badge/KMeans-2ea043?style=flat-square) ![KNN](https://img.shields.io/badge/KNN-2ea043?style=flat-square) ![Bayesiano](https://img.shields.io/badge/Estimador_Bayesiano-2ea043?style=flat-square) &nbsp;·&nbsp; 🚧 Documentación en progreso
 
 Clasificador multimodal de piezas industriales (tuerca, tornillo, arandela, clavo): KMeans sobre imágenes para visión por computadora y KNN sobre audio para reconocimiento por sonido. A partir de una muestra reducida (10 piezas) y una base de datos con la composición esperada de lotes de 100 unidades, un estimador bayesiano infiere de qué lote es más probable que provenga la muestra.
+
+### [Nodus](https://github.com/germanricco/Nodus)
+
+![Python](https://img.shields.io/badge/Python-1f6feb?style=flat-square) ![PySide6](https://img.shields.io/badge/PySide6_(Qt)-1f6feb?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-1f6feb?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-2ea043?style=flat-square) &nbsp;·&nbsp; 🚀 [Release disponible](https://github.com/germanricco/Nodus/releases/latest) para Windows y Linux
+
+App de escritorio de finanzas personales, local-first: sin nube, sin cuentas y con todos los datos en un único archivo del usuario. Pensada para quienes manejan pesos y dólares a la vez (cuentas multimoneda, tipo de cambio real en cada compra, patrimonio en cualquiera de las dos monedas). Es mi proyecto de software de punta a punta: arquitectura en capas, base de datos con migraciones, tests, empaquetado e instaladores, interfaz bilingüe y accesible por teclado.
