@@ -11,18 +11,25 @@
 **Estudiante de último año de Ingeniería Mecatrónica: modelo, controlo y simulo sistemas electromecánicos, y construyo el software que los pone en marcha.**
 
 ```python
-class GermanRicco(IngenieroMecatronico):
-    desde        = "Mendoza, AR · UNCuyo, último año"
-    herramientas = ["MATLAB/Simulink", "Python", "C/C++"]
-    construyo    = ["sistemas de control", "robots",
-                    "el software que los rodea"]
-    lema         = "simular antes de soldar"
-    trabajo      = "data annotation para entrenar modelos de IA"
-    ahora        = ["brazo robótico teleoperado",
-                    "primer producto: ML + CV + path planning"]
-    aprendiendo  = ["control discreto", "IoT e Industria 4.0", "realidad virtual"]
-    vision       = "solarpunk: robótica + energías verdes"
-    idiomas      = {"es": "nativo", "en": "profesional"}
+class GermanRicco(Mecatronica):
+    desde = "Mendoza, AR"
+    estudio = "UNCuyo, último año"
+    herramientas = ["MATLAB/Simulink",
+                    "Python", "C/C++"]
+    construyo = ["controladores",
+                 "robots",
+                 "y su software"]
+    lema = "simular, luego soldar"
+    trabajo = "data annotation (IA)"
+    ahora = ["brazo teleoperado",
+             "1er producto: ML + CV"]
+    aprendo = ["control discreto",
+               "IoT e Industria 4.0",
+               "realidad virtual"]
+    # robótica + energías verdes
+    vision = "solarpunk"
+    idiomas = {"es": "nativo",
+               "en": "profesional"}
 ```
 
 <br/>

@@ -11,18 +11,25 @@
 **Final-year Mechatronics Engineering student who models, controls and simulates electromechanical systems, and builds the software that brings them to life.**
 
 ```python
-class GermanRicco(MechatronicsEngineer):
-    based_in  = "Mendoza, AR · UNCuyo, final year"
-    toolbox   = ["MATLAB/Simulink", "Python", "C/C++"]
-    builds    = ["control systems", "robots",
-                 "the software around them"]
-    motto     = "simulate before you solder"
-    day_job   = "data annotation for AI training"
-    now       = ["teleoperated robot arm",
-                 "first product: ML + CV + path planning"]
-    learning  = ["discrete control", "IoT & Industry 4.0", "virtual reality"]
-    vision    = "solarpunk: robotics + green energy"
-    speaks    = {"es": "native", "en": "professional"}
+class GermanRicco(Mechatronics):
+    based_in = "Mendoza, AR"
+    studies = "UNCuyo, final year"
+    toolbox = ["MATLAB/Simulink",
+               "Python", "C/C++"]
+    builds = ["control systems",
+              "robots",
+              "and their software"]
+    motto = "simulate, then solder"
+    day_job = "AI data annotation"
+    now = ["robot arm (teleop)",
+           "first product: ML + CV"]
+    learning = ["discrete control",
+                "IoT & Industry 4.0",
+                "virtual reality"]
+    # robotics + green energy
+    vision = "solarpunk"
+    speaks = {"es": "native",
+              "en": "professional"}
 ```
 
 <br/>
