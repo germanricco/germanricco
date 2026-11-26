@@ -14,14 +14,14 @@
   <g font-family="'Fira Code','Courier New',monospace">
     <mask id="typeMask">
       <rect x="265" y="21" width="0" height="26" fill="#ffffff">
-        <animate attributeName="width" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.25000;1.00000" values="0;430;430"/>
+        <animate attributeName="width" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35714;1.00000" values="0;430;430"/>
       </rect>
     </mask>
     <g mask="url(#typeMask)">
       <text x="480" y="41" text-anchor="middle" fill="#39FF14" filter="url(#glow)" font-size="16" font-weight="700">&gt;_ Germán Ricco | Control Systems &amp; Robotics</text>
     </g>
     <rect y="22" width="3" height="22" fill="#39FF14" filter="url(#glow)">
-      <animate attributeName="x" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.25000;1.00000" values="263;695;695"/>
+      <animate attributeName="x" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35714;1.00000" values="263;695;695"/>
       <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0"/>
     </rect>
   </g>
@@ -68,126 +68,141 @@
   <!-- CONTROLLER -->
   <g>
     <rect x="182" y="50" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="232" y="72" text-anchor="middle" fill="#7ee787" font-size="13" font-weight="700">CONTROLLER</text>
-    <text x="232" y="86" text-anchor="middle" fill="#3fb950" font-size="9">C(z) · PID</text>
+    <text x="232" y="71" text-anchor="middle" fill="#7ee787" font-size="13" font-weight="700">CONTROLLER</text>
+    <text x="232" y="88" text-anchor="middle" fill="#aff5b4" font-size="11">C(z) · PID</text>
     <path pathLength="100" d="M182,75 L182,58 A 8,8 0 0 1 190,50 L274,50 A 8,8 0 0 1 282,58 L282,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.02795;0.07795;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.02695;0.02795;0.07795;0.07895;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.02529;0.08243;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.02386;0.02529;0.08243;0.08386;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M182,75 L182,92 A 8,8 0 0 0 190,100 L274,100 A 8,8 0 0 0 282,92 L282,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.02795;0.07795;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.02695;0.02795;0.07795;0.07895;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.02529;0.08243;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.02386;0.02529;0.08243;0.08386;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <!-- AMPLIFIER -->
   <g>
     <rect x="327" y="50" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="377" y="72" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">AMPLIFIER</text>
-    <text x="377" y="86" text-anchor="middle" fill="#3fb950" font-size="9">K_a · PWM</text>
+    <text x="377" y="71" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">AMPLIFIER</text>
+    <text x="377" y="88" text-anchor="middle" fill="#aff5b4" font-size="11">K_a · PWM</text>
     <path pathLength="100" d="M327,75 L327,58 A 8,8 0 0 1 335,50 L419,50 A 8,8 0 0 1 427,58 L427,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.10590;0.15590;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.10490;0.10590;0.15590;0.15690;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.10772;0.16486;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.10629;0.10772;0.16486;0.16629;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M327,75 L327,92 A 8,8 0 0 0 335,100 L419,100 A 8,8 0 0 0 427,92 L427,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.10590;0.15590;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.10490;0.10590;0.15590;0.15690;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.10772;0.16486;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.10629;0.10772;0.16486;0.16629;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <!-- ACTUATOR -->
   <g>
     <rect x="472" y="50" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="522" y="72" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">ACTUATOR</text>
-    <text x="522" y="86" text-anchor="middle" fill="#3fb950" font-size="9">(motor)</text>
+    <text x="522" y="71" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">ACTUATOR</text>
+    <text x="522" y="88" text-anchor="middle" fill="#aff5b4" font-size="11">(motor)</text>
     <path pathLength="100" d="M472,75 L472,58 A 8,8 0 0 1 480,50 L564,50 A 8,8 0 0 1 572,58 L572,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.18385;0.23385;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.18285;0.18385;0.23385;0.23485;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.19015;0.24729;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.18872;0.19015;0.24729;0.24872;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M472,75 L472,92 A 8,8 0 0 0 480,100 L564,100 A 8,8 0 0 0 572,92 L572,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.18385;0.23385;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.18285;0.18385;0.23385;0.23485;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.19015;0.24729;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.18872;0.19015;0.24729;0.24872;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <g>
     <circle cx="635" cy="75" r="18" fill="#161b22" stroke="#2ea043" stroke-width="1.5">
-      <animate attributeName="stroke" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.26180;0.27180;0.30180;0.31180;1.00000" values="#2ea043;#2ea043;#39FF14;#39FF14;#2ea043;#2ea043"/>
     </circle>
     <text x="635" y="80" text-anchor="middle" fill="#7ee787" font-size="16" font-weight="700">&#931;</text>
     <text x="611" y="65" text-anchor="middle" fill="#7ee787" font-size="12" font-weight="700">+</text>
     <text x="647" y="51" text-anchor="middle" fill="#7ee787" font-size="12" font-weight="700">+</text>
-    <circle r="4" fill="#39FF14" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.26180;0.31180;1.00000" path="M617,75 L653,75"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.26080;0.26180;0.31180;0.31280;1.00000" values="0;0;1;1;0;0"/>
-    </circle>
+    <path pathLength="100" d="M617,75 A 18,18 0 0 0 653,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="40 460" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.27258;0.32972;1.00000" values="0;0;-60;-60"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.27115;0.27258;0.32972;0.33115;1.00000" values="0;0;1;1;0;0"/>
+    </path>
+    <path pathLength="100" d="M635,57 A 18,18 0 0 1 653,75" fill="none" stroke="#D95319" stroke-width="3" stroke-dasharray="40 460" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.27258;0.32972;1.00000" values="0;0;-60;-60"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.27115;0.27258;0.32972;0.33115;1.00000" values="0;0;1;1;0;0"/>
+    </path>
     <circle r="4" fill="#D95319" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.26180;0.31180;1.00000" path="M635,15 L635,57 L653,75"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.26080;0.26180;0.31180;0.31280;1.00000" values="0;0;1;1;0;0"/>
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.24898;0.27258;1.00000" path="M635,15 L635,57"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.24755;0.24898;0.27258;0.27401;1.00000" values="0;0;1;1;0;0"/>
     </circle>
   </g>
   <!-- PLANT -->
   <g>
     <rect x="698" y="50" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="748" y="72" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">PLANT</text>
-    <text x="748" y="86" text-anchor="middle" fill="#3fb950" font-size="9">G(s)</text>
+    <text x="748" y="71" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">PLANT</text>
+    <text x="748" y="88" text-anchor="middle" fill="#aff5b4" font-size="11">G(s)</text>
     <path pathLength="100" d="M698,75 L698,58 A 8,8 0 0 1 706,50 L790,50 A 8,8 0 0 1 798,58 L798,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.33975;0.38975;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.33875;0.33975;0.38975;0.39075;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35501;0.41216;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35358;0.35501;0.41216;0.41358;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M698,75 L698,92 A 8,8 0 0 0 706,100 L790,100 A 8,8 0 0 0 798,92 L798,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.33975;0.38975;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.33875;0.33975;0.38975;0.39075;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35501;0.41216;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.35358;0.35501;0.41216;0.41358;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <!-- SENSOR -->
   <g>
     <rect x="698" y="150" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="748" y="172" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">SENSOR</text>
-    <text x="748" y="186" text-anchor="middle" fill="#3fb950" font-size="9">H(s)</text>
+    <text x="748" y="171" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">SENSOR</text>
+    <text x="748" y="188" text-anchor="middle" fill="#aff5b4" font-size="11">H(s)</text>
     <path pathLength="100" d="M798,175 L798,158 A 8,8 0 0 0 790,150 L706,150 A 8,8 0 0 0 698,158 L698,175" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.50155;0.55155;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.50055;0.50155;0.55155;0.55255;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.51331;0.57045;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.51188;0.51331;0.57045;0.57188;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M798,175 L798,192 A 8,8 0 0 1 790,200 L706,200 A 8,8 0 0 1 698,192 L698,175" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.50155;0.55155;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.50055;0.50155;0.55155;0.55255;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.51331;0.57045;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.51188;0.51331;0.57045;0.57188;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <!-- FILTER -->
   <g>
     <rect x="472" y="150" width="100" height="50" rx="8" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
-    <text x="522" y="172" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">FILTER</text>
-    <text x="522" y="186" text-anchor="middle" fill="#3fb950" font-size="9">F(s)</text>
+    <text x="522" y="171" text-anchor="middle" fill="#7ee787" font-size="14" font-weight="700">FILTER</text>
+    <text x="522" y="188" text-anchor="middle" fill="#aff5b4" font-size="11">F(s)</text>
     <path pathLength="100" d="M572,175 L572,158 A 8,8 0 0 0 564,150 L480,150 A 8,8 0 0 0 472,158 L472,175" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.62981;0.67981;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.62881;0.62981;0.67981;0.68081;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.64126;0.69840;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.63983;0.64126;0.69840;0.69983;1.00000" values="0;0;1;1;0;0"/>
     </path>
     <path pathLength="100" d="M572,175 L572,192 A 8,8 0 0 1 564,200 L480,200 A 8,8 0 0 1 472,192 L472,175" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="20 480" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.62981;0.67981;1.00000" values="0;0;-80;-80"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.62881;0.62981;0.67981;0.68081;1.00000" values="0;0;1;1;0;0"/>
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.64126;0.69840;1.00000" values="0;0;-80;-80"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.63983;0.64126;0.69840;0.69983;1.00000" values="0;0;1;1;0;0"/>
     </path>
   </g>
   <g>
     <circle cx="119" cy="75" r="18" fill="#161b22" stroke="#2ea043" stroke-width="1.5">
-      <animate attributeName="stroke" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.95000;0.96000;0.99500;1.00000" values="#2ea043;#2ea043;#39FF14;#39FF14;#2ea043"/>
     </circle>
     <text x="119" y="80" text-anchor="middle" fill="#7ee787" font-size="16" font-weight="700">&#931;</text>
     <text x="108" y="99" text-anchor="middle" fill="#7ee787" font-size="12" font-weight="700">-</text>
     <text x="84" y="82" text-anchor="middle" fill="#7ee787" font-size="12" font-weight="700">+</text>
+    <path pathLength="100" d="M101,75 A 18,18 0 0 1 137,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="40 460" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.94286;1.00000" values="0;0;-60"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.94143;0.94286;1.00000" values="0;0;1;1"/>
+    </path>
     <circle r="4" fill="#39FF14" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000" keyTimes="0.00000;0.95000;1.00000" path="M101,75 L137,75"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.94900;0.95000;1.00000" values="0;0;1;1"/>
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.92038;0.94286;1.00000" path="M61,75 L101,75"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.91895;0.92038;0.94286;0.94429;1.00000" values="0;0;1;1;0;0"/>
     </circle>
-    <circle r="4" fill="#39FF14" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000" keyTimes="0.00000;0.95000;1.00000" path="M119,93 L137,75"/>
-      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.94900;0.95000;1.00000" values="0;0;1;1"/>
+    <path pathLength="100" d="M119,93 A 18,18 0 0 0 137,75" fill="none" stroke="#39FF14" stroke-width="3" stroke-dasharray="40 460" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.94286;1.00000" values="0;0;-60"/>
+      <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.94143;0.94286;1.00000" values="0;0;1;1"/>
+    </path>
+  </g>
+  <g>
+    <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.43321;0.43463;0.46264;0.46835;1.00000" values="0;0;1;1;0;0"/>
+    <circle r="9" fill="#39FF14" opacity="0.25" filter="url(#glow)">
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.43463;0.46835;1.00000" path="M838,75 L898,75"/>
+    </circle>
+    <circle r="5" fill="#39FF14" filter="url(#glow)">
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;1.00000;1.00000" keyTimes="0.00000;0.43463;0.46835;1.00000" path="M838,75 L898,75"/>
     </circle>
   </g>
   <g>
-    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.02695;0.02795;0.07795;0.07895;0.10490;0.10590;0.15590;0.15690;0.18285;0.18385;0.23385;0.23485;0.26080;0.26180;0.31180;0.31280;0.33875;0.33975;0.38975;0.39075;0.50055;0.50155;0.55155;0.55255;0.62881;0.62981;0.67981;0.68081;0.94900;0.95000;1.00000" values="1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0"/>
+    <animate attributeName="opacity" dur="7s" repeatCount="indefinite" keyTimes="0.00000;0.02386;0.02529;0.08243;0.08386;0.10629;0.10772;0.16486;0.16629;0.18872;0.19015;0.24729;0.24872;0.27115;0.27258;0.32972;0.33115;0.35358;0.35501;0.41216;0.41358;0.51188;0.51331;0.57045;0.57188;0.63983;0.64126;0.69840;0.69983;0.94143;0.94286;1.00000" values="1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0;1;1;0;0"/>
     <circle r="9" fill="#39FF14" opacity="0.25" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.02765;0.08910;0.11675;0.17819;0.20584;0.26729;0.29494;0.31706;0.34471;0.40616;0.51676;0.57820;0.65562;0.71707;0.98436;1.00000" keyTimes="0.00000;0.02795;0.07795;0.10590;0.15590;0.18385;0.23385;0.26180;0.31180;0.33975;0.38975;0.50155;0.55155;0.62981;0.67981;0.95000;1.00000" path="M137,75 L182,75 L282,75 L327,75 L427,75 L472,75 L572,75 L617,75 L653,75 L698,75 L798,75 L838,75 L838,175 L798,175 L698,175 L572,175 L472,175 L119,175 L119,93 Z"/>
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.02765;0.08910;0.11675;0.17819;0.20584;0.26729;0.29494;0.31706;0.34471;0.40616;0.51676;0.57820;0.65562;0.71707;0.98436;1.00000" keyTimes="0.00000;0.02529;0.08243;0.10772;0.16486;0.19015;0.24729;0.27258;0.32972;0.35501;0.41216;0.51331;0.57045;0.64126;0.69840;0.94286;1.00000" path="M137,75 L182,75 L282,75 L327,75 L427,75 L472,75 L572,75 L617,75 L653,75 L698,75 L798,75 L838,75 L838,175 L798,175 L698,175 L572,175 L472,175 L119,175 L119,93 Z"/>
     </circle>
     <circle r="5" fill="#39FF14" filter="url(#glow)">
-      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.02765;0.08910;0.11675;0.17819;0.20584;0.26729;0.29494;0.31706;0.34471;0.40616;0.51676;0.57820;0.65562;0.71707;0.98436;1.00000" keyTimes="0.00000;0.02795;0.07795;0.10590;0.15590;0.18385;0.23385;0.26180;0.31180;0.33975;0.38975;0.50155;0.55155;0.62981;0.67981;0.95000;1.00000" path="M137,75 L182,75 L282,75 L327,75 L427,75 L472,75 L572,75 L617,75 L653,75 L698,75 L798,75 L838,75 L838,175 L798,175 L698,175 L572,175 L472,175 L119,175 L119,93 Z"/>
+      <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.02765;0.08910;0.11675;0.17819;0.20584;0.26729;0.29494;0.31706;0.34471;0.40616;0.51676;0.57820;0.65562;0.71707;0.98436;1.00000" keyTimes="0.00000;0.02529;0.08243;0.10772;0.16486;0.19015;0.24729;0.27258;0.32972;0.35501;0.41216;0.51331;0.57045;0.64126;0.69840;0.94286;1.00000" path="M137,75 L182,75 L282,75 L327,75 L427,75 L472,75 L572,75 L617,75 L653,75 L698,75 L798,75 L838,75 L838,175 L798,175 L698,175 L572,175 L472,175 L119,175 L119,93 Z"/>
     </circle>
   </g>
   </g>
