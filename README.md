@@ -1,5 +1,7 @@
 <div align="center">
   <img src="assets/banner-control-loop.svg" alt="Germán Ricco — Control Systems & Robotics" width="960" />
+
+  **English** · [🇦🇷 Español](https://github.com/germanricco/germanricco/blob/main/README.es.md)
 </div>
 
 <br/>
@@ -22,8 +24,6 @@ class GermanRicco(MechatronicsEngineer):
     vision    = "solarpunk: robotics + green energy"
     speaks    = {"es": "native", "en": "professional"}
 ```
-
-<sub>🇦🇷 Estudiante de último año de Ingeniería Mecatrónica (UNCuyo): modelo, controlo y simulo sistemas electromecánicos, y construyo el software que los pone en marcha.</sub>
 
 <br/>
 
