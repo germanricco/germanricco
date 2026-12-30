@@ -21,8 +21,6 @@ class GermanRicco(Mecatronica):
                  "y su software"]
     lema = "simular, luego soldar"
     trabajo = "data annotation (IA)"
-    ahora = ["brazo teleoperado",
-             "1er producto: ML + CV"]
     aprendo = ["control discreto",
                "IoT e Industria 4.0",
                "realidad virtual"]

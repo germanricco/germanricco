@@ -21,8 +21,6 @@ class GermanRicco(Mechatronics):
               "and their software"]
     motto = "simulate, then solder"
     day_job = "AI data annotation"
-    now = ["robot arm (teleop)",
-           "first product: ML + CV"]
     learning = ["discrete control",
                 "IoT & Industry 4.0",
                 "virtual reality"]
